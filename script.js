@@ -67,6 +67,11 @@ const gameController = (function () {
     }
 
     function play(index) {
+
+        if(!activePlayer){
+            return;
+        }
+
         if (gameOver) {
             statusMessage = "The game is over!";
             return;
